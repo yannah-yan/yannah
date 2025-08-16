@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<img src="pshs logo - rgb (1).png" alt="PSHS logo" width = 100x100>
+<h1>Pisayantist Profile Page</h1>
+</head>
+<style>table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+    </style>
+<body>
+    
+</body>
+</html>
+
+<img src="https://lh3.googleusercontent.com/a/ACg8ocLgHeGZU3jpHycpeeKOrWRjclsfCUYKCLyDwBXQ5gJW6iOKzSH3=s288-c-no" alt="">
+<table>
+    <tr>
+      <td>Name</td>
+      <td>Yannah Simone D. Rodrigo</td>
+    </tr>
+
+    <tr>
+        <td>Pisay Admission Year</td>
+        <td>2023</td>
+    </tr>
+
+    <tr>
+        <td>Section</td>
+        <td>Pearl, Kamia, Lithium</td>
+    </tr>
+
+    <tr>
+        <td>Advisers</td>
+        <td>Ms. Michelle Cuestas, Ms. Karen Rachel J. San Pablo, Mrs. Jessa Mae Villanuva-Magno</td>
+    </tr>
+
+    <tr>
+        <td>Interests</td>
+        <td> <ul>
+            <li>Playing sports</li>
+            <li>Cooking</li>
+            <li>Eating</li>
+            <li>Writing</li>
+        </td></ul>
+    </tr>
+
+    <tr>
+        <td>Field of Research Interest</td>
+        <td>Bio,Ve</td>
+    </tr>
+
+    <tr>
+        <td>Career Goal</td>
+        <td>Medicine</td>
+    </tr>
+
+    <tr>
+        <td>Social Media</td>
+        <td><a href="https://chat.google.com/dm/9z-VIMAAAAE/JYFieLgj7t0/JYFieLgj7t0?cls=10" >Facebook</a>, <a href="https://chat.google.com/dm/9z-VIMAAAAE/iHH27vsdSHg/iHH27vsdSHg?cls=10">Instagram</a>
+        </td>
+        
+    </tr>
+
